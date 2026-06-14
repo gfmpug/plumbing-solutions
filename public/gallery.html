@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Work – Plumbing Solutions | Sydney Plumber Gallery</title>
+  <meta name="description" content="See photos of completed plumbing jobs by Plumbing Solutions across Sydney – hot water installations, drain clearing, bathroom renovations, gas fitting and more.">
+  <link rel="stylesheet" href="/css/styles.css">
+  <style>
+    .gallery-grid-lg {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    @media (min-width: 640px) { .gallery-grid-lg { grid-template-columns: repeat(3, 1fr); } }
+    @media (min-width: 1024px) { .gallery-grid-lg { grid-template-columns: repeat(4, 1fr); } }
+
+    .gallery-item-lg {
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+      aspect-ratio: 1;
+      cursor: pointer;
+    }
+    .gallery-item-lg:nth-child(1)  { background: linear-gradient(135deg, #1a3a5c, #0d5c8a); }
+    .gallery-item-lg:nth-child(2)  { background: linear-gradient(135deg, #1b3a1b, #2e7d32); }
+    .gallery-item-lg:nth-child(3)  { background: linear-gradient(135deg, #3a1a00, #7a3800); }
+    .gallery-item-lg:nth-child(4)  { background: linear-gradient(135deg, #1a0a3a, #4a1580); }
+    .gallery-item-lg:nth-child(5)  { background: linear-gradient(135deg, #0a3a3a, #0a7a7a); }
+    .gallery-item-lg:nth-child(6)  { background: linear-gradient(135deg, #3a2800, #7a5500); }
+    .gallery-item-lg:nth-child(7)  { background: linear-gradient(135deg, #1a2a3a, #2a4a6a); }
+    .gallery-item-lg:nth-child(8)  { background: linear-gradient(135deg, #2a1a00, #5a3500); }
+    .gallery-item-lg:nth-child(9)  { background: linear-gradient(135deg, #0a1a3a, #2a3a8a); }
+    .gallery-item-lg:nth-child(10) { background: linear-gradient(135deg, #1a3a1a, #3a6a3a); }
+    .gallery-item-lg:nth-child(11) { background: linear-gradient(135deg, #3a0a0a, #8a2a2a); }
+    .gallery-item-lg:nth-child(12) { background: linear-gradient(135deg, #0a2a3a, #1a5a7a); }
+
+    .gallery-item-lg .gallery-placeholder { width: 100%; height: 100%; }
+    .gallery-item-lg .gallery-overlay { opacity: 0; transition: opacity 0.22s ease; }
+    .gallery-item-lg:hover .gallery-overlay { opacity: 1; }
+
+    .gallery-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+    .filter-btn {
+      padding: 8px 18px;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      border: 2px solid #e2e8f0;
+      background: white;
+      color: #4a5568;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: #1565c0;
+      border-color: #1565c0;
+      color: white;
+    }
+
+    .gallery-cta-inline {
+      background: #e3f0ff;
+      border: 1px dashed #1565c0;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 8px;
+      text-align: center;
+      padding: 16px;
+      aspect-ratio: 1;
+    }
+    .gallery-cta-inline p { font-size: 0.8rem; color: #1565c0; margin: 0; }
+    .gallery-cta-inline strong { font-size: 0.9rem; color: #0d2137; }
+  </style>
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <div class="logo-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Plumbing Solutions</span>
+          <span class="logo-tagline">Family Owned · Fast & Reliable</span>
+        </div>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/services.html" class="nav-link">Services</a></li>
+          <li><a href="/gallery.html" class="nav-link">Our Work</a></li>
+          <li><a href="/about.html" class="nav-link">About</a></li>
+          <li><a href="/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-cta">
+          <a href="tel:0200000000">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12.3 19.79 19.79 0 0 1 1.61 3.68 2 2 0 0 1 3.58 1.5h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.87-1.87a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            (02) XXXX XXXX
+          </a>
+        </div>
+      </nav>
+      <div class="header-cta">
+        <a href="tel:0200000000" class="btn-call">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12.3 19.79 19.79 0 0 1 1.61 3.68 2 2 0 0 1 3.58 1.5h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.87-1.87a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (02) XXXX XXXX
+        </a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="/">Home</a>
+      <span>›</span>
+      <span class="current">Our Work</span>
+    </div>
+    <h1>Our Work</h1>
+    <p>A selection of completed jobs across Sydney – from quick fixes to full installations.</p>
+  </div>
+</section>
+
+<section class="section section-white">
+  <div class="container">
+    <div class="gallery-filter">
+      <button class="filter-btn active">All Work</button>
+      <button class="filter-btn">Hot Water</button>
+      <button class="filter-btn">Drains</button>
+      <button class="filter-btn">Bathrooms</button>
+      <button class="filter-btn">Gas</button>
+      <button class="filter-btn">Commercial</button>
+    </div>
+
+    <div class="gallery-grid-lg">
+
+      <div class="gallery-item-lg fade-up">
+        <div class="gallery-placeholder">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="8" x2="15" y2="8"/></svg>
+          <span>Rheem Gas Hot Water Install</span>
+        </div>
+        <div class="gallery-overlay"><span>Hot Water</span></div>
+      </div>
+
+      <div class="gallery-item-lg fade-up">
+        <div class="gallery-placeholder">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2c0 6-8 6-8 12a8 8 0 0 0 16 0c0-6-8-6-8-12z"/></svg>
+          <span>Blocked Kitchen Drain</span>
+        </div>
+        <div class="gallery-overlay"><span>Drains</span></div>
+      </div>
+
+      <div class="gallery-item-lg fade-up">
+        <div class="gallery-placeholder">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span>Full Bathroom Reno – Penrith</span>
+        </div>
+        <div class="gallery-overlay"><span>Bathroom</span></div>
+      </div>
+
+      <div class="gallery-item-lg fade-up">
+        <div class="gallery-placeholder">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span>Gas Cooktop Connection</span>
+        </div>
+        <div class="gallery-overlay"><span>Gas</span></div>
+      </div>
+
+      <div class="gallery-item-lg fade-up">
+        <div class="gallery-placeholder">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/></svg>
+          <span>Office Bathroom Fit-Out</span>
+        </div>
+        <div class="gallery-overlay"><span>Commercial</span></div>
+      </div>
+
+      <div class="gallery-item-lg fade-up">
+        <div class="gallery-placeholder">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="3" width="14" height="18" rx="2"/></svg>
+          <span>Solar Hot Water Install</span>
+        </div>
+        <div class="gallery-overlay"><span>Hot Water</span></div>
+      </div>
+
+      <div class="gallery-item-lg fade-up">
+        <div class="gallery-placeholder">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          <span>Burst Pipe Repair</span>
+        </div>
+        <div class="gallery-overlay"><span>Maintenance</span></div>
+      </div>
+
+      <div class="gallery-item-lg fade-up">
+        <div class="gallery-placeholder">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2c0 6-8 6-8 12a8 8 0 0 0 16 0c0-6-8-6-8-12z"/><line x1="12" y1="10" x2="12" y2="16"/></svg>
+          <span>Tree Root Drain Clearing</span>
+        </div>
+        <div class="gallery-overlay"><span>Drains</span></div>
+      </div>
+
+      <div class="gallery-item-lg fade-up">
+        <div class="gallery-placeholder">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Ensuite Renovation – Parramatta</span>
+        </div>
+        <div class="gallery-overlay"><span>Bathroom</span></div>
+      </div>
+
+      <div class="gallery-item-lg fade-up">
+        <div class="gallery-placeholder">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span>Gas BBQ Point Install</span>
+        </div>
+        <div class="gallery-overlay"><span>Gas</span></div>
+      </div>
+
+      <div class="gallery-item-lg fade-up">
+        <div class="gallery-placeholder">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/></svg>
+          <span>Restaurant Kitchen Plumbing</span>
+        </div>
+        <div class="gallery-overlay"><span>Commercial</span></div>
+      </div>
+
+      <div class="gallery-cta-inline fade-up">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+        <strong>Add Your Photos</strong>
+        <p>Got photos of completed jobs? We'll add them here.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Testimonial pull quote -->
+<section class="section section-gray">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Reviews</span>
+      <h2>Happy Customers</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-up">
+        <div class="testimonial-stars">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testimonial-text">"The work they did on our bathroom was absolutely first-class. Clean, tidy, and done in one day. We'll be calling them for everything from now on."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar avatar-blue">M</div>
+          <div>
+            <div class="author-name">Michael T.</div>
+            <div class="author-location">Castle Hill, NSW</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="testimonial-stars">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testimonial-text">"Our restaurant kitchen drains kept blocking. They came out, cleared everything and gave us tips to prevent it happening again. Excellent, professional service."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar avatar-orange">L</div>
+          <div>
+            <div class="author-name">Lisa C.</div>
+            <div class="author-location">Restaurant Owner, Blacktown</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="testimonial-stars">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testimonial-text">"New solar hot water system installed in a morning. The guys were on time, careful with the garden and left everything spotless. Highly recommended."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar avatar-green">R</div>
+          <div>
+            <div class="author-name">Robert F.</div>
+            <div class="author-location">Kellyville, NSW</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container">
+    <h2>Want Work Like This at Your Home?</h2>
+    <p>Get in touch today for a free quote. We service Sydney and all surrounding suburbs.</p>
+    <div class="cta-actions">
+      <a href="tel:0200000000" class="btn btn-primary btn-lg">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12.3 19.79 19.79 0 0 1 1.61 3.68 2 2 0 0 1 3.58 1.5h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.87-1.87a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Now
+      </a>
+      <a href="/contact.html" class="btn btn-outline-white btn-lg">Get a Quote</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <div class="footer-logo">Plumbing Solutions</div>
+        <p>Family owned and operated plumbing business serving Sydney and surrounding suburbs.</p>
+        <div class="footer-contact-links">
+          <a href="tel:0200000000" class="footer-contact-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12.3 19.79 19.79 0 0 1 1.61 3.68 2 2 0 0 1 3.58 1.5h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.87-1.87a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            (02) XXXX XXXX
+          </a>
+          <a href="mailto:plumbingdemo8321@gmail.com" class="footer-contact-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            plumbingdemo8321@gmail.com
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/gallery.html">Our Work</a></li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="/services.html#general-maintenance">General Maintenance</a></li>
+          <li><a href="/services.html#blocked-drains">Blocked Drains</a></li>
+          <li><a href="/services.html#hot-water-repairs">Hot Water Repairs</a></li>
+          <li><a href="/services.html#hot-water-installations">Hot Water Installs</a></li>
+          <li><a href="/services.html#gas-fitting">Gas Fitting</a></li>
+          <li><a href="/services.html#commercial">Commercial</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Business Hours</h4>
+        <div class="footer-hours-list">
+          <div class="footer-hours-row"><span class="fday">Mon – Fri</span><span class="ftime">7am – 5pm</span></div>
+          <div class="footer-hours-row"><span class="fday">Saturday</span><span class="ftime">8am – 2pm</span></div>
+          <div class="footer-hours-row"><span class="fday">Sunday</span><span class="ftime">Emergency only</span></div>
+        </div>
+        <div class="footer-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Sydney & Surrounding Suburbs
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Plumbing Solutions. All rights reserved.</p>
+      <p>Licensed Plumber | ABN: XX XXX XXX XXX</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>
